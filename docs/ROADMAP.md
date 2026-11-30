@@ -79,4 +79,4 @@ an older installed copy.
 - **1.0.0** - Initial build: the
   fish/wordmark crossfade badge, idle wink (eye position computed from
   the SVG path's bounding box via `svgpathtools`), aria-hidden images +
-  aria-label accessibility pass, Custom CSS param.
+  aria-label accessibility pass.

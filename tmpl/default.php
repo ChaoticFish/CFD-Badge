@@ -13,7 +13,7 @@ $imgBase = Uri::root(true) . '/modules/mod_cfdbadge/images/';
     <img class="cfd-badge__text" src="<?php echo $imgBase; ?>cf-fish-logo-text.svg" alt="" width="1000" height="218">
 </a>
 <style>
-.cfd-badge{aspect-ratio: 990/500; display: block; position: relative;}
+.cfd-badge{aspect-ratio: 990/500; display: block; margin: 0 auto; position: relative;}
 .cfd-badge__fishlayer{inset: 0; position: absolute; transition: opacity .35s ease;}
 .cfd-badge__fishlayer img{height: 100%; left: 0; object-fit: contain; position: absolute; top: 0; width: 100%;}
 .cfd-badge__eyelid{background: #000; border-radius: 50%; height: 16%; left: 23.8%; position: absolute; top: 46.1%; transform: translate(-50%, -50%) scaleY(0); transform-origin: center; transition: transform .12s ease-in-out; width: 8.2%;}

@@ -44,6 +44,16 @@
                     label="MOD_CFDBADGE_FIELD_ALT_LABEL"
                     description="MOD_CFDBADGE_FIELD_ALT_DESC"
                 />
+                <field
+                    name="custom_css"
+                    type="textarea"
+                    filter="raw"
+                    rows="6"
+                    cols="40"
+                    default=""
+                    label="MOD_CFDBADGE_FIELD_CSS_LABEL"
+                    description="MOD_CFDBADGE_FIELD_CSS_DESC"
+                />
             </fieldset>
         </fields>
     </config>

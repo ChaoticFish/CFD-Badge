@@ -30,6 +30,9 @@ $imgBase = Uri::root(true) . '/modules/mod_cfdbadge/images/';
     }
 }
 </style>
+<?php if ($customCss !== '') : ?>
+<style><?php echo $customCss; ?></style>
+<?php endif; ?>
 <script>
 (function () {
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

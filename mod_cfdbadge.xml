@@ -7,7 +7,7 @@
     <license>GNU General Public License version 2 or later</license>
     <authorEmail>hello@chaoticfishdesign.com</authorEmail>
     <authorUrl>https://chaoticfishdesign.com</authorUrl>
-    <version>1.0.0</version>
+    <version>1.0.3</version>
     <description>MOD_CFDBADGE_DESC</description>
     <files>
         <filename module="mod_cfdbadge">mod_cfdbadge.php</filename>
@@ -29,6 +29,16 @@
                     label="MOD_CFDBADGE_FIELD_LINK_LABEL"
                     description="MOD_CFDBADGE_FIELD_LINK_DESC"
                 />
+                <field
+                    name="link_target"
+                    type="radio"
+                    default="_blank"
+                    label="MOD_CFDBADGE_FIELD_TARGET_LABEL"
+                    description="MOD_CFDBADGE_FIELD_TARGET_DESC"
+                >
+                    <option value="_blank">MOD_CFDBADGE_FIELD_TARGET_BLANK</option>
+                    <option value="_self">MOD_CFDBADGE_FIELD_TARGET_SELF</option>
+                </field>
                 <field
                     name="badge_width"
                     type="number"
@@ -57,4 +67,7 @@
             </fieldset>
         </fields>
     </config>
+    <updateservers>
+        <server type="collection" name="Chaotic Fish Design">https://chaoticfishdesign.com/updates/cfd.xml</server>
+    </updateservers>
 </extension>

@@ -5,7 +5,7 @@ use Joomla\CMS\Uri\Uri;
 
 $imgBase = Uri::root(true) . '/modules/mod_cfdbadge/images/';
 ?>
-<a class="cfd-badge" href="<?php echo $linkUrl; ?>" target="_blank" rel="noopener noreferrer" style="width:<?php echo $badgeWidth; ?>px" aria-label="<?php echo $altText; ?>">
+<a class="cfd-badge" href="<?php echo $linkUrl; ?>" target="<?php echo $linkTarget; ?>"<?php echo $linkTarget === '_blank' ? ' rel="noopener noreferrer"' : ''; ?> style="width:<?php echo $badgeWidth; ?>px" aria-label="<?php echo $altText; ?>">
     <span class="cfd-badge__fishlayer">
         <img class="cfd-badge__fish" src="<?php echo $imgBase; ?>cf-fish-logo.svg" alt="<?php echo $altText; ?>" width="990" height="500">
         <span class="cfd-badge__eyelid" aria-hidden="true"></span>

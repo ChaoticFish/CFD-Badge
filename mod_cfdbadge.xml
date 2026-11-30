@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="4.0" client="site" method="upgrade">
+    <name>MOD_CFDBADGE</name>
+    <author>Chaotic Fish Design Studio</author>
+    <creationDate>September 2026</creationDate>
+    <copyright>Copyright (C) Chaotic Fish Design Studio.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>hello@chaoticfishdesign.com</authorEmail>
+    <authorUrl>https://chaoticfishdesign.com</authorUrl>
+    <version>1.0.0</version>
+    <description>MOD_CFDBADGE_DESC</description>
+    <files>
+        <filename module="mod_cfdbadge">mod_cfdbadge.php</filename>
+        <folder>tmpl</folder>
+        <folder>images</folder>
+        <filename>index.html</filename>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/en-GB.mod_cfdbadge.ini</language>
+        <language tag="en-GB">language/en-GB/en-GB.mod_cfdbadge.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="link_url"
+                    type="url"
+                    default="https://chaoticfishdesign.com"
+                    label="MOD_CFDBADGE_FIELD_LINK_LABEL"
+                    description="MOD_CFDBADGE_FIELD_LINK_DESC"
+                />
+                <field
+                    name="badge_width"
+                    type="number"
+                    default="200"
+                    filter="integer"
+                    label="MOD_CFDBADGE_FIELD_WIDTH_LABEL"
+                    description="MOD_CFDBADGE_FIELD_WIDTH_DESC"
+                />
+                <field
+                    name="alt_text"
+                    type="text"
+                    default="Chaotic Fish Design Studio"
+                    label="MOD_CFDBADGE_FIELD_ALT_LABEL"
+                    description="MOD_CFDBADGE_FIELD_ALT_DESC"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
